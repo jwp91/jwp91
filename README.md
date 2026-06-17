@@ -1,8 +1,9 @@
 ## Hey there,
 
-I'm currently a masters student in the Pritzker School of Molecular Engineering at the University of Chicago. My current studies are focused on AI & Computation for Materials: I graduate from this program in 2026.
+I'm a recent master's grad from the University of Chicago. My studies there focused on AI & Materials Modeling, and I worked in Dr. Chibueze Amanchukwu's lab (@AmanchukwuLab) developing an automated robotic system for assembling coin cell batteries (BatteryLab). I'm heading next to North Carolina State University's Chemical and Biological Engineering program to begin doctoral studies in the fall. 
 
-Previously, I studied chemical engineering student at Brigham Young University in Provo, UT. From September 2023 until September 2025, I worked with Dr. David Lignell (BYU Ignite), developing a flamelet-progress variable approach to more accurately capture fire and flame behavior under high stress with heat loss (including radiation). We're summarizing our results and hoping to submit the work for publication soon.
+Previously, I studied chemical engineering student at Brigham Young University in Provo, UT. During the schoolyears between September 2023 and September 2025, I worked with Dr. David Lignell (@BYUignite), developing a flamelet-progress variable approach to more accurately capture fire and flame behavior under high stress with heat loss (including radiation).
+
 <!--
 **jwp91/jwp91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
