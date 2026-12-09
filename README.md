@@ -1,8 +1,8 @@
 ## Hey there,
 
-I'm a recent master's grad from the University of Chicago. My studies there focused on AI & Materials Modeling, and I worked in Dr. Chibueze Amanchukwu's lab (@AmanchukwuLab) developing an automated robotic system for assembling coin cell batteries (BatteryLab). I'm heading next to North Carolina State University's Chemical and Biological Engineering program to begin doctoral studies in the fall. 
+I'm currently working in Dr. Milad Abolhasani's group at NC State. Our main focus is developing microfluidic self-driving labs for autonomous nanomaterial synthesis, including both hardware and software development. 
 
-Previously, I studied chemical engineering at Brigham Young University in Provo, UT. During the schoolyears between September 2023 and September 2025, I worked with Dr. David Lignell (@BYUignite), developing a flamelet-progress variable approach to more accurately capture fire and flame behavior under high stress with heat loss (including radiation). On the side, some friends and I got up to building a prototype self-moving chessboard (Harry Potter-style), as well as a auto-balancing see-saw contraption to test out nested PID loops.
+In spring 2026 I graduate with a master's in engineering from the University of Chicago. My studies there focused on AI & Materials Modeling, and I worked in Dr. Chibueze Amanchukwu's lab developing an automated robotic system for assembling coin cell batteries (BatteryLab). Prior to that time, I studied chemical engineering at Brigham Young University in Provo, UT. During the school years between September 2023 and September 2025, I worked with Dr. David Lignell (@BYUignite), developing a flamelet-progress variable approach to more accurately capture fire and flame behavior under high stress with heat loss (including radiation). On the side, some friends and I got up to building a prototype self-moving chessboard as well as an auto-balancing see-saw contraption to test out nested PID loops. 
 
 <!--
 **jwp91/jwp91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
